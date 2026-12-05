@@ -1,0 +1,24 @@
+{
+  "name": "feasibility-readiness-checker",
+  "version": "2.0.0",
+  "description": "Feasibility & Cost Readiness Architect | مدقق جاهزية دراسة الجدوى — Bilingual (Arabic & English) diagnostic that structures initial CAPEX, OPEX, working capital, sector risks and the data checklist needed before an investor-grade feasibility study and financial model.",
+  "author": {
+    "name": "Rama Al Bringi – SCPA — مكتب أدمن للحلول المحاسبية ودراسات الجدوى",
+    "url": "https://ramaalbrin-cfo.sy/",
+    "email": "ramaalbrin@gmail.com"
+  },
+  "homepage": "https://ramaalbrin-cfo.sy/",
+  "keywords": [
+    "feasibility-study",
+    "financial-modeling",
+    "capex-opex",
+    "working-capital",
+    "cfo-advisory",
+    "cpa",
+    "دراسة-جدوى",
+    "تحليل-مالي",
+    "نمذجة-مالية",
+    "تكاليف-تأسيس-مشروع",
+    "محاسب-قانوني"
+  ]
+}
