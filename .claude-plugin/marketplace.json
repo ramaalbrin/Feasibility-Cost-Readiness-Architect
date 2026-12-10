@@ -1,0 +1,13 @@
+{
+  "name": "admin-office-plugins",
+  "owner": {
+    "name": "Rama Al Bringi – SCPA",
+    "email": "ramaalbrin@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "feasibility-readiness-checker",
+      "source": "./"
+    }
+  ]
+}
