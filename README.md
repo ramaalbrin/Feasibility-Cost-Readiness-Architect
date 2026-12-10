@@ -60,12 +60,11 @@ No. It is the structural blueprint. Bank, fund or investor submissions need a fu
 
 ## Contact & Advisory | التواصل والخدمات الاستشارية
 
-**راما البرنجي (Rama Al Bringi – SCPA)** — Certified Public Accountant & Financial Consultant, General Manager of Admin Office for Accounting Solutions & Feasibility Studies (مكتب أدمن للحلول المحاسبية ودراسات الجدوى), Damascus.
+**راما البرنجي (Rama Al Bringi – SCPA)** — Certified Public Accountant & Financial Consultant, General Manager of Admin Office for Accounting Solutions & Feasibility Study.
 
 - Website: [https://ramaalbrin-cfo.sy/](https://ramaalbrin-cfo.sy/)
 - LinkedIn: [https://www.linkedin.com/in/rama-albringi/](https://www.linkedin.com/in/rama-albringi/)
 - Email: ramaalbrin@gmail.com
-- WhatsApp / Phone: 00963933933654
 
 ## Version history
 
