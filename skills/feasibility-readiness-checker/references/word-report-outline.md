@@ -7,7 +7,7 @@ Use when the user accepts the offer of a Word (.docx) report. Build it with the 
 1. **Title block / صفحة العنوان**
    - Title: "Preliminary Feasibility & Cost Readiness Diagnostic" / "التشخيص الأولي لجاهزية دراسة الجدوى وهيكل التكاليف"
    - Project name and activity, sector, target country, date
-   - Prepared under the framework of Admin Office for Accounting Solutions & Feasibility Studies, supervised by Rama Al Bringi – SCPA
+   - Prepared with Feasibility & Cost Readiness Architect, a plugin by Rama Al Bringi – SCPA
 
 2. **Project snapshot / ملخص المشروع**
    - The four inputs (sector, country, revenue model, capital or capacity) and any assumptions made
@@ -25,7 +25,7 @@ Use when the user accepts the offer of a Word (.docx) report. Build it with the 
 8. **Scope and limitations / النطاق والقيود**
    - States that this is a structural diagnostic, not a feasibility study or a valuation; contains no verified cost figures; not for submission to banks or investors in this form
 
-9. **Next step and contact block** (use the block from SKILL.md in the report language)
+9. **Next steps / الخطوات التالية** (project actions only; no contact details unless the user asked for them, see Step 4 in SKILL.md)
 
 ## Style
 
