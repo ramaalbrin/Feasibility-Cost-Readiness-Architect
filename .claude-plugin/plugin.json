@@ -1,13 +1,15 @@
 {
   "name": "feasibility-readiness-checker",
-  "version": "2.0.0",
+  "displayName": "Feasibility & Cost Readiness Architect",
+  "version": "2.0.1",
   "description": "Feasibility & Cost Readiness Architect | مدقق جاهزية دراسة الجدوى — Bilingual (Arabic & English) diagnostic that structures initial CAPEX, OPEX, working capital, sector risks and the data checklist needed before an investor-grade feasibility study and financial model.",
   "author": {
-    "name": "Rama Al Bringi – SCPA — مكتب أدمن للحلول المحاسبية ودراسات الجدوى",
+    "name": "Rama Al Bringi – SCPA",
     "url": "https://ramaalbrin-cfo.sy/",
     "email": "ramaalbrin@gmail.com"
   },
   "homepage": "https://ramaalbrin-cfo.sy/",
+  "repository": "https://github.com/ramaalbrin/Feasibility-Cost-Readiness-Architect",
   "keywords": [
     "feasibility-study",
     "financial-modeling",
