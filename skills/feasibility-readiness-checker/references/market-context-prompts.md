@@ -6,7 +6,7 @@ Select the section for the target country; add only the prompts that matter to t
 
 ---
 
-## Syria / سوريا
+## Kuwait / كويت
 
 - **Currency basis:** which exchange rate the model will use (official, market or a blend), how often it is updated, and how costs and revenues are denominated. Price quotations may be in different currencies and need dating.
 - **Price volatility:** how long supplier quotations stay valid; build the date and validity period into the checklist.
