@@ -23,7 +23,7 @@ Claude asks for any missing core inputs (sector, country, revenue model, optiona
 3. Three sector-specific risks and blind spots
 4. Data room and fieldwork checklist, with Critical and Important items
 
-It then offers a branded Word report you can send to a client. The plugin never invents cost figures: every cost item comes with the evidence that fixes its value (quotations, lease terms, official fee schedules).
+It then offers a Word report you can keep or share. The plugin never invents cost figures: every cost item comes with the evidence that fixes its value (quotations, lease terms, official fee schedules).
 
 ## Install | التثبيت
 
@@ -37,7 +37,7 @@ Claude Code (version 2.1.275 or later), one command:
 
 | Part | Purpose |
 |------|---------|
-| `skills/feasibility-readiness-checker/SKILL.md` | Workflow, ground rules, bilingual contact block |
+| `skills/feasibility-readiness-checker/SKILL.md` | Workflow, ground rules, contact details on request |
 | `references/sector-risk-library.md` | CAPEX, OPEX, risk and data lists for manufacturing, healthcare, logistics, real estate, tech/fintech, e-commerce, hospitality/F&B, vocational training, plus a generic fallback |
 | `references/market-context-prompts.md` | What to verify for Syria, Saudi Arabia, UAE/GCC and other countries (licensing, tax, currency, labor) |
 | `references/word-report-outline.md` | Layout for the optional Word report |
@@ -58,9 +58,17 @@ No. It is the structural blueprint. Bank, fund or investor submissions need a fu
 
 ---
 
+## Data and privacy | البيانات والخصوصية
+
+This plugin contains instructions and reference text only. It runs no code, connects to no server of its own, and sends no data to the author.
+
+تتكوّن الإضافة من تعليمات ونصوص مرجعية فقط. لا تشغّل أي برمجيات، ولا تتصل بخادم خاص بها، ولا ترسل أي بيانات إلى المؤلفة.
+
+---
+
 ## Contact & Advisory | التواصل والخدمات الاستشارية
 
-**راما البرنجي (Rama Al Bringi – SCPA)** — Certified Public Accountant & Financial Consultant, General Manager of Admin Office for Accounting Solutions & Feasibility Study.
+**راما البرنجي (Rama Al Bringi – SCPA)** — Independent Certified Public Accountant & Financial Consultant | محاسبة قانونية ومستشارة مالية مستقلة
 
 - Website: [https://ramaalbrin-cfo.sy/](https://ramaalbrin-cfo.sy/)
 - LinkedIn: [https://www.linkedin.com/in/rama-albringi/](https://www.linkedin.com/in/rama-albringi/)
@@ -68,6 +76,7 @@ No. It is the structural blueprint. Bank, fund or investor submissions need a fu
 
 ## Version history
 
+- **2.1.0** — Contact details now appear only when the user asks for a full study; author presented as an independent consultant; data and privacy note.
 - **2.0.1** — Manifest cleanup for directory submission (single-script author name, display name, repository link) and a short disclosure line at the end of every diagnostic.
 - **2.0.0** — Rebuilt: sector risk library, country verification prompts, critical vs. important checklist items, optional Word report, no-invented-figures rule made explicit.
 - **1.2.0** — Single-skill diagnostic with contact block.
